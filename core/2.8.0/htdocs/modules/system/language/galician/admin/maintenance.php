@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Comprobar a táboa(s)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analizar a táboa(s)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'rexistro(s)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Optimizar a táboa(s)');
+
+// ---- scaffolded for [galician] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Non se puido crear nin protexer o directorio do volcado, polo que non se escribiu ningún volcado.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'O volcado escribiuse, pero non se puideron restrinxir os seus permisos ao propietario (0600). Comprobe o ficheiro antes de deixalo no servidor.');

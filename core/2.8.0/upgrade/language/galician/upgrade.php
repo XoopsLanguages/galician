@@ -37,3 +37,6 @@ define('_CONTINUE', 'Continuar');
 define('XOOPS_ERROR_ENCOUNTERED', 'Erro');
 define('XOOPS_ERROR_SEE_BELOW', 'Ver a continuación para mensaxes.');
 define('_FILE_ACCESS_ERROR', 'Non se puido acceder ao ficheiro %s');
+
+// ---- scaffolded for [galician] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Alternar a navegación');

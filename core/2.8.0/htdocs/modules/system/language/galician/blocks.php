@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "O bloque \"Contidos en espera\"
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Altura do bloque (liñas)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Idioma');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Visualización do idioma');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Grade de bandeiras');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Bandeiras e nomes nativos');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Só nomes nativos');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Lista despregable');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Columnas (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Ancho das bandeiras en píxeles (16–48)');

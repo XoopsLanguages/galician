@@ -124,3 +124,21 @@ define('_US_DESCRIPTIONMAX', 'Lonxitude máxima: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Está seguro de que quere pechar a sesión?');
 
+
+// ---- scaffolded for [galician] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'O contrasinal contén un carácter que non se pode usar.');
+define('_US_PWDTOOLONG', 'O contrasinal supera a lonxitude máxima.');
+define('_US_FORGETDEVICES', 'Esquecer os dispositivos lembrados');
+define('_US_FORGETDEVICES_CONFIRM', 'Impedir que todos os dispositivos que lembran esta conta inicien sesión automaticamente? Cada un pedirá o seu contrasinal a próxima vez. As sesións que xa estean abertas noutros dispositivos seguen abertas ata que remate; cambie o seu contrasinal para pechalas tamén.');
+define('_US_FORGETDEVICES_DONE', 'Os seus dispositivos lembrados foron esquecidos. Cada un pedirá o seu contrasinal a próxima vez.');
+define('_US_FORGETDEVICES_FAILED', 'Non se puideron esquecer os seus dispositivos lembrados. Ténteo de novo máis tarde.');
+define('_US_REMEMBER_NOT_CLEARED', 'Non se puido borrar no servidor un inicio de sesión lembrado neste dispositivo. O seu propietario pode detelo con «Esquecer os dispositivos lembrados» na configuración da súa conta.');
+define('_US_LOGOUT_UNCONFIRMED', 'Pechouse a sesión neste dispositivo, pero o sitio non puido confirmar que se cancelase o seu inicio de sesión lembrado. Se cre que se copiou a cookie, use «Esquecer os dispositivos lembrados» ou cambie o seu contrasinal.');
+define('_US_REMEMBER_NOT_SAVED', 'Iniciou sesión, pero non se puido lembrar este dispositivo. Pediráselle o contrasinal a próxima vez.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasters');
+define('_US_GROUP_USERS', 'Usuarios rexistrados');
+define('_US_GROUP_ANONYMOUS', 'Usuarios anónimos');
+define('_US_LANGUAGE', 'Idioma');
+define('_US_LANGUAGE_DESC', 'Selecciona o idioma usado na túa conta.');

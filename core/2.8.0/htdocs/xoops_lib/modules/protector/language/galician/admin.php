@@ -11,7 +11,7 @@ define('_AM_TH_AXENTE', 'AGENT');
 define('_AM_TH_TYPE', 'Tipo');
 define('_AM_TH_DESCRIPTION', 'Descrición');
 define('_AM_TH_BADIPS','IP incorrectas<br><br><span style="font-weight:normal;">Escribe cada IP unha liña<br>en branco significa que todas as IP están permitidas</span>');
-define('_AM_TH_GROUP1IPS','IPs permitidas para o grupo=1<br><br><span style="font-weight:normal;">Escribe cada IP unha liña.<br>192.168. significa 192.168.*<br>blank significa que todas as IP están permitidas</span>');
+define('_AM_TH_GROUP1IPS','IP permitidas para Group=1<br><br><span style="font-weight:normal;">Introduza un enderezo ou prefixo por liña. Os prefixos rematan en punto ou dous puntos (192.168. ou 2001:db8:).<br>Inclúa a súa IP actual ou deixe en branco para permitir todas as IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Rexistro compacto');
 define('_AM_BUTTON_COMPACTLOG', 'Compactar!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Eliminaranse os rexistros duplicados (IP, Tipo).');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Última hora');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [galician] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Non se gardou ningunha das dúas listas. Introduza enderezos ou prefixos válidos do Grupo 1 que inclúan a súa IP actual, ou deixe o campo en branco para permitir todas as IP.');

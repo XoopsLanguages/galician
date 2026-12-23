@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Uso');
 define('_AM_SYSTEM_ACTIVE', 'Activo');
 define('_AM_SYSTEM_MENUS', 'Menús');
 define('_AM_SYSTEM_MENUS_DESC', 'Xestionar os menús de navegación do sitio');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Idiomas');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Xestiona os idiomas da interface instalados, o estado dos paquetes de idioma e as traducións propias do sitio.');

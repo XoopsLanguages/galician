@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', '%s usuario(s) atopado(s)');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Non existe ese usuario');
+
+// ---- scaffolded for [galician] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'O enderezo de correo electrónico non é válido');

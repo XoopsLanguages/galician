@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Deshabilitar comentarios');
 define('_CM_USER', 'Nome');
 define('_CM_EMAIL', 'Correo electrónico');
 define('_CM_URL', 'Sitio web');
+
+// ---- scaffolded for [galician] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Non se puido gardar o comentario.');

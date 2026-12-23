@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Sentímolo, os ficheiros Flash (.swf) xa non son c
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Desconectado do panel de publicidade');
+
+// ---- scaffolded for [galician] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Pechar a sesión na área de clientes de bandeiras?');
+define('_BANNERS_LOGGED_OUT', 'Pechou a sesión na área de clientes de bandeiras.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Enviar as estatísticas da bandeira %d ao enderezo de correo electrónico da súa conta?');
